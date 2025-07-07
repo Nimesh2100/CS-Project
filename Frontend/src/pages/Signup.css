@@ -1,0 +1,35 @@
+.signup-container {
+  background-color: #fff1c1;
+  padding: 40px;
+  max-width: 500px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.signup-form label {
+  text-align: left;
+  font-weight: 500;
+}
+
+.signup-form input {
+  padding: 10px;
+  border: none;
+  background-color: #aab491;
+  border-radius: 4px;
+}
+
+.signup-form button {
+  background-color: #ffcc5c;
+  padding: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
