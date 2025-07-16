@@ -1,0 +1,47 @@
+// src/pages/AdminDashboard.jsx
+import React from "react";
+import teaImage from "../assets/back2.jpg";
+import cropImage from "../assets/back3.jpg";
+import userImage from "../assets/back.jpg"; // Or use a different admin-related image
+import "./AdminDashboard.css";
+
+const adminTiles = [
+  {
+    img: teaImage,
+    title: "Tea Varieties",
+    desc: "Add or update tea varieties for different zones.",
+  },
+  {
+    img: cropImage,
+    title: "Crop Care",
+    desc: "Manage crop care instructions and pest control updates.",
+  },
+  {
+    img: userImage,
+    title: "User Management",
+    desc: "View or delete user accounts and permissions.",
+  },
+];
+
+const AdminDashboard = () => {
+  return (
+    <div className="dashboard">
+      <section className="featured-updates">
+        <h2>Admin Dashboard</h2>
+        <div className="updates-grid">
+          {adminTiles.map((tile, i) => (
+            <div className="update-card" key={i}>
+              <img src={tile.img} alt={tile.title} />
+              <div className="update-info">
+                <h3>{tile.title}</h3>
+                <p>{tile.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default AdminDashboard;
