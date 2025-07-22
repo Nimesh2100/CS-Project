@@ -1,12 +1,17 @@
+// src/Components/Layout.jsx
 import React from "react";
-import Navbar from "./Navbar"; // ✅ Adjust path if needed
 import { Outlet } from "react-router-dom";
+import Navbar from "./Navbar"; // ✅ Adjust path if needed
+import Footer from "./Footer"; // ✅ Adjust path if needed
 
 const Layout = () => {
   return (
     <>
       <Navbar />
-      <Outlet />
+      <main style={{ minHeight: "calc(100vh - 200px)" }}>
+        <Outlet />
+      </main>
+      <Footer />
     </>
   );
 };
