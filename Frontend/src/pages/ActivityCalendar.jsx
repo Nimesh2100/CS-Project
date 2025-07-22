@@ -51,4 +51,8 @@ const ActivityCalendar = () => {
   );
 };
 
+<<<<<<< HEAD
 export default ActivityCalendar;
+=======
+export default ActivityCalendar;
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6

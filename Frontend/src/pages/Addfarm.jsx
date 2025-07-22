@@ -148,4 +148,8 @@ const AddFarm = () => {
   );
 };
 
+<<<<<<< HEAD
 export default AddFarm;
+=======
+export default AddFarm;
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6

@@ -15,6 +15,8 @@ const Navbar = () => {
       <div className="auth-buttons">
         <Link to="/signup"><button className="signup">Sign up</button></Link>
         <Link to="/login"><button className="login">Login</button></Link>
+        
+
       </div>
     </nav>
   );

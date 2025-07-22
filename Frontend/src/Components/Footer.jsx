@@ -1,6 +1,9 @@
 import React from "react";
 import "./Footer.css";
+<<<<<<< HEAD
 import { FaMapMarkerAlt, FaPhone,FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
+=======
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
 
 const Footer = () => (
   <footer className="footer">
@@ -15,6 +18,7 @@ const Footer = () => (
         </ul>
       </div>
       <div className="footer-col">
+<<<<<<< HEAD
         <h4>Contact</h4>
         <ul>
           <li><FaMapMarkerAlt /> Tea Research Institute, Sooriyakanda, Sri Lanka</li>
@@ -24,13 +28,21 @@ const Footer = () => (
         </ul>
       </div>
       <div className="footer-col">
+=======
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
         <h4>About</h4>
         <ul>
           <li><a href="#">About Us</a></li>
           <li><a href="#">Tea Gardens</a></li>
           <li><a href="#">Sustainability</a></li>
+<<<<<<< HEAD
         </ul>
         </div>
+=======
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
       <div className="footer-col newsletter">
         <h4>Subscribe</h4>
         <p>Get updates & promotions:</p>
@@ -55,4 +67,8 @@ const Footer = () => (
   </footer>
 );
 
+<<<<<<< HEAD
 export default Footer;
+=======
+export default Footer;
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6

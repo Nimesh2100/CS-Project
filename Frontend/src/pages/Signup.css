@@ -11,7 +11,11 @@
 .signup-form {
   background-color: #ffffff;
   justify-content: center;
+<<<<<<< HEAD
   align-items: left;
+=======
+   align-items: center;
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
   padding: 40px 30px;
   border-radius: 12px;
   width: 100%;
@@ -21,7 +25,11 @@
 
 .signup-form h2 {
   text-align: center;
+<<<<<<< HEAD
   margin-bottom: 25px;
+=======
+  margin-bottom: 24px;
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
   color: #2d6a4f;
   font-size: 28px;
 }
@@ -53,6 +61,13 @@
   cursor: pointer;
   transition: background-color 0.3s ease;
   margin-top: 16px;
+<<<<<<< HEAD
+=======
+}
+
+.signup-form button:hover {
+  background-color: #2d6a4f;
+>>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
 }
 
 .signup-form button:hover {
