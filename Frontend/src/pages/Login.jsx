@@ -1,11 +1,7 @@
 
 // src/pages/Login.jsx
 import React, { useState } from "react";
-<<<<<<< HEAD
 import { useNavigate,Link } from "react-router-dom";
-=======
-import { useNavigate } from "react-router-dom";
->>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
 import "./Login.css"; // if needed
 
 const Login = () => {
@@ -39,10 +35,6 @@ const Login = () => {
     <div className="login-form">
       <h2>Login</h2>
       <form onSubmit={handleLogin}>
-<<<<<<< HEAD
-        <label htmlFor="email">Email</label>
-=======
->>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
         <input
           type="email"
           placeholder="Email"
@@ -50,10 +42,6 @@ const Login = () => {
           onChange={(e) => setEmail(e.target.value)}
           required
         />
-<<<<<<< HEAD
-        <label htmlFor="password">Password</label>
-=======
->>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
         <input
           type="password"
           placeholder="Password"
@@ -62,13 +50,10 @@ const Login = () => {
           required
         />
         <button type="submit">Login</button>
-<<<<<<< HEAD
 
         <div className="forgot-password">
            <center><Link to="/forgotpassword">Forgot password?</Link></center>
           </div>
-=======
->>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
       </form>
     </div>
         </div>

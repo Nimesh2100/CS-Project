@@ -47,8 +47,6 @@ function App() {
         <Route path="/admincrop-care" element={<AdminCropCare />} />
         <Route path="/admin-add-tea-variety" element={<AdminAddTeaVariety />}/>        
         
-      
-        
       </Route>
       
     </Routes>
