@@ -1,22 +1,16 @@
 // src/pages/AdminDashboard.jsx
 import React from "react";
-<<<<<<< HEAD
 import { Link } from "react-router-dom";
-=======
->>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
 import teaImage from "../assets/back2.jpg";
 import cropImage from "../assets/back3.jpg";
 import userImage from "../assets/back.jpg"; // Or use a different admin-related image
 import "./AdminDashboard.css";
 
-<<<<<<< HEAD
 
 const AdminDashboard = () => {
   
-  const adminTiles = [
-=======
 const adminTiles = [
->>>>>>> 9225a5120e19b9aea7a75fa573e84e1a89478fc6
+
   {
     img: teaImage,
     title: "Tea Varieties",
