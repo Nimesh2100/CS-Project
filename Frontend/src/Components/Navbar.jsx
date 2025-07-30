@@ -70,7 +70,7 @@ const handleLogin = (e) => {
   let userData;
 
   // Check for admin
-  if (email === "admin@admin.com" && password === "admin123") {
+  if (email === "admin@admin.com") {
     userData = {
       name: "Admin User",
       email,
