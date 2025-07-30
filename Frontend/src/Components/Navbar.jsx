@@ -28,9 +28,9 @@ const Navbar = () => {
   
   // Form state
   const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    password: ''
+    name: "",
+    email: "",
+    password: "",
   });
   
   const navigate = useNavigate();
@@ -62,46 +62,64 @@ const Navbar = () => {
   }, []);
 
   // Handle login
-  const handleLogin = (e) => {
-    e.preventDefault();
-    const userData = { 
-      name: 'Alex Johnson', // In real app, get from API response
-      email: formData.email,
-      avatar: 'https://placehold.co/80x80?text=AJ'
+const handleLogin = (e) => {
+  e.preventDefault();
+
+  const { email, password } = formData;
+
+  let userData;
+
+  // Check for admin
+  if (email === "admin@admin.com" && password === "admin123") {
+    userData = {
+      name: "Admin User",
+      email,
+      avatar: "https://placehold.co/80x80?text=AU",
+      role: "admin" // Add this line
     };
-    
-    // Persist to localStorage
-    localStorage.setItem('isAuthenticated', 'true');
-    localStorage.setItem('user', JSON.stringify(userData));
-    
-    // Update state
-    setIsAuthenticated(true);
-    setUser(userData);
-    setShowAuthModal(false);
-    setFormData({ name: '', email: '', password: '' });
-    navigate('/');
+
+    navigate("/admin");
+  } else {
+    userData = {
+      name: "Alex Johnson", // Can be dynamic later
+      email,
+      avatar: "https://placehold.co/80x80?text=AJ",
+      role: "user" // Add this line
+    };
+
+    navigate("/dashboard");
+  }
+
+  localStorage.setItem("isAuthenticated", "true");
+  localStorage.setItem("user", JSON.stringify(userData));
+  setIsAuthenticated(true);
+  setUser(userData);
+  setShowAuthModal(false);
+  setFormData({ name: "", email: "", password: "" });
+};
+
+
+// Handle register
+const handleRegister = (e) => {
+  e.preventDefault();
+
+  const userData = {
+    name: formData.name,
+    email: formData.email,
+    avatar: "https://placehold.co/80x80?text=NU",
   };
 
-  // Handle register
-  const handleRegister = (e) => {
-    e.preventDefault();
-    const userData = { 
-      name: formData.name,
-      email: formData.email,
-      avatar: 'https://placehold.co/80x80?text=NU'
-    };
-    
-    // Persist to localStorage
-    localStorage.setItem('isAuthenticated', 'true');
-    localStorage.setItem('user', JSON.stringify(userData));
-    
-    // Update state
-    setIsAuthenticated(true);
-    setUser(userData);
-    setShowAuthModal(false);
-    setFormData({ name: '', email: '', password: '' });
-    navigate('/');
-  };
+  localStorage.setItem("isAuthenticated", "true");
+  localStorage.setItem("user", JSON.stringify(userData));
+  setIsAuthenticated(true);
+  setUser(userData);
+  setShowAuthModal(false);
+  setFormData({ name: "", email: "", password: "" });
+
+  // Redirect to user dashboard
+  navigate("/dashboard");
+};
+
 
   // Handle logout
   const handleLogout = () => {
@@ -232,6 +250,15 @@ const Navbar = () => {
                         </div>
                       </div>
                       <ul className="profile-menu">
+                        {/* Show Dashboard link only for admin */}
+                        {user?.email === "admin@admin.com" && (
+                          <li>
+                            <Link to="/admin" className="menu-item" onClick={() => setShowUserMenu(false)}>
+                              <AccountIcon className="menu-icon" />
+                              <span>Dashboard</span>
+                            </Link>
+                          </li>
+                        )}
                         <li>
                           <Link to="/account" className="menu-item" onClick={() => setShowUserMenu(false)}>
                             <AccountIcon className="menu-icon" />

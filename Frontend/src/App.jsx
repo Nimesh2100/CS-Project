@@ -12,7 +12,6 @@ import ActivityCalendar from "./pages/ActivityCalendar";
 import ProfileMenu from "./Components/ProfileMenu.jsx";
 import Contact from "./Components/Contact.jsx"
 import ForgotPassword from "./pages/ForgotPassword";
-import Contact from "./pages/Contact";
 import Journey from "./pages/Journey";
 import AboutUs from "./pages/AboutUs";
 import ViewStateDetails from "./pages/ViewStateDetails";
