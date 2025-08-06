@@ -94,3 +94,7 @@
   color: #666;
 }
 
+.tile-link {
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,5 +1,5 @@
-// src/pages/Home.jsx
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom"; // ✅ Import Link
 import back1 from "../assets/back.jpg";
 import back2 from "../assets/back2.jpg";
 import back3 from "../assets/back3.jpg";
@@ -36,10 +36,15 @@ const Home = () => {
           <h3>Tea Varieties</h3>
           <p>Explore the diverse range of Ceylon teas.</p>
         </div>
-        <div className="tile">
-          <h3>Farmer Guide</h3>
-          <p>Step-by-step guide to improve your plantation.</p>
-        </div>
+
+        {/* ✅ Farmer Guide Tile as a Link */}
+        <Link to="/farmer-guide" className="tile-link">
+          <div className="tile">
+            <h3>Farmer Guide</h3>
+            <p>Step-by-step guide to improve your plantation.</p>
+          </div>
+        </Link>
+
         <div className="tile">
           <h3>Support</h3>
           <p>Reach out for farming or technical support.</p>
