@@ -22,6 +22,9 @@ import AdminTeaVarities from "./pages/AdminTeaVarities";
 import AdminCropCare from "./pages/AdminCropCare";
 import AdminAddTeaVariety from "./pages/AdminAddTeaVariety";
 import FarmerGuide from "./pages/FarmerGuide"; // ✅ Import FarmerGuide
+// Import the new TeaVarH component
+import TeaVarH from "./pages/TeaVarH";
+import Live from "./pages/Live";  // import Live componen
 
 function App() {
   return (
@@ -34,19 +37,19 @@ function App() {
         <Route path="contact" element={<Contact />} />
         <Route path="journey" element={<Journey />} />
         <Route path="aboutUs" element={<AboutUs />} />
-        <Route path="/dashboard" element={<Dashboard />} />
-        <Route path="/add-farm" element={<AddFarm />} />
-        <Route path="/view-farm" element={<ViewStateDetails />} />
-        <Route path="/activity" element={<ActivityCalendar />} />
-        <Route path="/tea-varieties" element={<TeaVar />} />
-        <Route path="/teadetail" element={<TeaDetail />} />
-        <Route path="/cropcare" element={<CropCare />} />
-        <Route path="/cropcaredetail" element={<CropCareDetail />} />
-        <Route path="/admin" element={<AdminDashboard />} />
-        <Route path="/adminteavar" element={<AdminTeaVarities />} />
-        <Route path="/admincrop-care" element={<AdminCropCare />} />
-        <Route path="/admin-add-tea-variety" element={<AdminAddTeaVariety />} />
-        <Route path="/farmer-guide" element={<FarmerGuide />} /> {/* ✅ Farmer Guide Route */}
+        <Route path="dashboard" element={<Dashboard />} />
+        <Route path="add-farm" element={<AddFarm />} />
+        <Route path="view-farm" element={<ViewStateDetails />} />
+        <Route path="activity" element={<ActivityCalendar />} /> 
+        <Route path="tea-varieties" element={<TeaVarH />} />  {/* Use TeaVarH here */}
+        <Route path="live-chat" element={<Live />} />
+        <Route path="teadetail" element={<TeaDetail />} />
+        <Route path="cropcare" element={<CropCare />} />
+        <Route path="cropcaredetail" element={<CropCareDetail />} />
+        <Route path="admin" element={<AdminDashboard />} />
+        <Route path="adminteavar" element={<AdminTeaVarities />} />
+        <Route path="admincrop-care" element={<AdminCropCare />} />
+        <Route path="admin-add-tea-variety" element={<AdminAddTeaVariety />} />        
       </Route>
     </Routes>
   );

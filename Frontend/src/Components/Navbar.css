@@ -204,6 +204,10 @@ body {
   color: var(--text-medium);
 }
 
+.signup {
+  background-color: white;
+  color: black;
+}
 .icon-button:hover {
   background-color: var(--gray-light);
   color: var(--primary);
