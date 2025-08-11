@@ -20,6 +20,9 @@ import AdminDashboard from "./pages/AdminDashboard";
 import AdminTeaVarities from "./pages/AdminTeaVarities";
 import AdminCropCare from "./pages/AdminCropCare";
 import AdminAddTeaVariety from "./pages/AdminAddTeaVariety";
+import FarmerGuideline from "./pages/FarmerGuideline";
+
+
 
 
 function App() {
@@ -45,7 +48,8 @@ function App() {
         <Route path="/admin" element={<AdminDashboard />} />
         <Route path="/adminteavar" element={<AdminTeaVarities />} />
         <Route path="/admincrop-care" element={<AdminCropCare />} />
-        <Route path="/admin-add-tea-variety" element={<AdminAddTeaVariety />}/>        
+        <Route path="/admin-add-tea-variety" element={<AdminAddTeaVariety />}/> 
+         <Route path="/farmer-guideline" element={<FarmerGuideline />} />   
         
       </Route>
       
