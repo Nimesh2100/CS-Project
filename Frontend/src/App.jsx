@@ -22,6 +22,7 @@ import AdminTeaVarities from "./pages/AdminTeaVarities";
 import AdminCropCare from "./pages/AdminCropCare";
 import AdminAddTeaVariety from "./pages/AdminAddTeaVariety";
 import FarmerGuide from "./pages/FarmerGuide"; // ✅ Import FarmerGuide
+import FarmerGuideline from "./pages/FarmerGuideline";
 // Import the new TeaVarH component
 import TeaVarH from "./pages/TeaVarH";
 import Live from "./pages/Live";  // import Live componen
