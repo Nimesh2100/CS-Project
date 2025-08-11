@@ -33,7 +33,7 @@ function App() {
         <Route index element={<Home />} />
         <Route path="login" element={<Login />} />
         <Route path="forgotpassword" element={<ForgotPassword />} />
-        <Route path="signup" element={<Signup />}/>
+        <Route path="signup" element={<Signup />}/> 
         <Route path="contact" element={<Contact />} />
         <Route path="journey" element={<Journey />} />
         <Route path="aboutUs" element={<AboutUs />} />
