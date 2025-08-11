@@ -31,20 +31,51 @@ const adminTiles = [
 ];
 
 const AdminDashboard = () => {
-  return (
+const adminTiles = [
+  {
+    img: teaImage,
+    title: "Tea Varieties",
+    desc: "Add or update tea varieties for different zones.",
+    link: "/adminteavar",
+  },
+  {
+    img: cropImage,
+    title: "Crop Care",
+    desc: "Manage crop care instructions and pest control updates.",
+    link: "/admincrop-care",
+  },
+  {
+    img: userImage,
+    title: "User Management",
+    desc: "View or delete user accounts and permissions.",
+  },
+];
+
+   return (
     <div className="dashboard">
       <section className="featured-updates">
         <h2>Admin Dashboard</h2>
+        
         <div className="updates-grid">
-          {adminTiles.map((tile, i) => (
-            <div className="update-card" key={i}>
+          {adminTiles.map((tile, i) => 
+           tile.link ? (
+            <Link to={tile.link} className="update-card" key={i}>
               <img src={tile.img} alt={tile.title} />
               <div className="update-info">
                 <h3>{tile.title}</h3>
                 <p>{tile.desc}</p>
               </div>
-            </div>
-          ))}
+            </Link>
+           ): (
+              <div className="update-card" key={i}>
+                <img src={tile.img} alt={tile.title} />
+                <div className="update-info">
+                  <h3>{tile.title}</h3>
+                  <p>{tile.desc}</p>
+                </div>
+              </div>
+            )
+          )}
         </div>
       </section>
     </div>

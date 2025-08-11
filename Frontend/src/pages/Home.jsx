@@ -1,9 +1,8 @@
 import React, { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router-dom"; // ✅ Import Link
 import back1 from "../assets/back.jpg";
 import back2 from "../assets/back2.jpg";
 import back3 from "../assets/back3.jpg";
-
 import "./Home.css";
 
 const Home = () => {
@@ -33,28 +32,23 @@ const Home = () => {
 
       {/* Quick Access Tiles */}
       <div className="quick-access">
-        <Link
-          to="/tea-varieties"
-          className="tile"
-          style={{ textDecoration: "none", color: "inherit" }}
-        >
+        <div className="tile">
           <h3>Tea Varieties</h3>
           <p>Explore the diverse range of Ceylon teas.</p>
+        </div>
+
+        {/* ✅ Farmer Guide Tile as a Link */}
+        <Link to="/farmer-guide" className="tile-link">
+          <div className="tile">
+            <h3>Farmer Guide</h3>
+            <p>Step-by-step guide to improve your plantation.</p>
+          </div>
         </Link>
 
         <div className="tile">
-          <h3>Farmer Guide</h3>
-          <p>Step-by-step guide to improve your plantation.</p>
+          <h3>Support</h3>
+          <p>Reach out for farming or technical support.</p>
         </div>
-
-        <Link
-          to="/live-chat"
-          className="tile"
-          style={{ textDecoration: "none", color: "inherit" }}
-        >
-          <h3>Live Chat</h3>
-          <p>Chat live with our tea experts for instant support.</p>
-        </Link>
       </div>
     </>
   );

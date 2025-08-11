@@ -2,27 +2,30 @@ import { Routes, Route } from "react-router-dom";
 import Layout from "./Components/Layout";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
-import ForgotPassword from "./pages/ForgotPassword";
 import Signup from "./pages/Signup";
-import Contact from "./pages/Contact";
+import Dashboard from "./pages/Dashbord.jsx";
+import AddFarm from "./pages/Addfarm";
+import AdminDashboard from "./pages/AdminDashboard";
+import TeaVarietyDetail from "./pages/TeaVarieties";
+import ActivityCalendar from "./pages/ActivityCalendar";
+import ProfileMenu from "./Components/ProfileMenu.jsx";
+import Contact from "./Components/Contact.jsx";
+import ForgotPassword from "./pages/ForgotPassword";
 import Journey from "./pages/Journey";
 import AboutUs from "./pages/AboutUs";
-import Dashboard from "./pages/Dashbord";
-import AddFarm from "./pages/Addfarm";
 import ViewStateDetails from "./pages/ViewStateDetails";
-import ActivityCalendar from "./pages/ActivityCalendar";
-
+import TeaVar from "./pages/TeaVar";
 import TeaDetail from './pages/TeaDetail';
 import CropCare from './pages/CropCare';
 import CropCareDetail from './pages/CropCareDetail';
-import AdminDashboard from "./pages/AdminDashboard";
 import AdminTeaVarities from "./pages/AdminTeaVarities";
 import AdminCropCare from "./pages/AdminCropCare";
 import AdminAddTeaVariety from "./pages/AdminAddTeaVariety";
-
+import FarmerGuide from "./pages/FarmerGuide"; // ✅ Import FarmerGuide
 // Import the new TeaVarH component
 import TeaVarH from "./pages/TeaVarH";
-import Live from "./pages/Live";  // import Live component
+import Live from "./pages/Live";  // import Live componen
+
 function App() {
   return (
     <Routes>
