@@ -12,7 +12,7 @@
   background-color: #ffffff;
   justify-content: center;
    align-items: center;
-  padding: 40px 30px;
+  padding: 10px 30px;
   border-radius: 12px;
   width: 100%;
   max-width: 400px;
@@ -22,7 +22,7 @@
 .signup-form h2 {
   text-align: center;
   margin-bottom: 25px;
-  color: #2d6a4f;
+  color: #061b12;
   font-size: 28px;
 }
 
@@ -30,14 +30,19 @@
   width: 100%;
   padding: 12px 15px;
   margin: 10px 0;
-  border: 1px solid #ccc;
+  border: 1px solid #a7a3a3;
   border-radius: 8px;
   font-size: 15px;
   transition: border-color 0.3s;
 }
 
+.signup-form input::placeholder {
+  color: #333333;
+  opacity: 1;
+}
+
 .signup-form input:focus {
-  border-color: #95d5b2;
+  border-color: #343534;
   outline: none;
 }
 

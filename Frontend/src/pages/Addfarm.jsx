@@ -96,20 +96,26 @@ const AddFarm = () => {
                 )
               )}
           </select>
-          <input
-            type="text"
+           <select
             name="dsDivision"
-            placeholder="DS Division"
             value={formData.dsDivision}
             onChange={handleChange}
-          />
-          <input
-            type="text"
-            name="gnDivision"
-            placeholder="GN Division"
-            value={formData.gnDivision}
-            onChange={handleChange}
-          />
+            required
+          >
+            <option value="">Select DS Division</option>
+            {formData.province &&
+              Object.keys(teaVarieties[formData.province] || {}).map(
+                (dist) => (
+                  <option key={dist} value={dist}>
+                    {dist}
+                  </option>
+                )
+              )}
+          </select>
+
+           
+          
+        
           <button type="submit">Add Farm</button>
         </form>
 

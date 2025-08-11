@@ -28,6 +28,12 @@
   margin-bottom: 20px;
 }
 
+.addfarm-form input::placeholder {
+  color: #333;
+  opacity: 1;
+}
+
+
 .addfarm-form input,
 .addfarm-form select {
   width: 100%;

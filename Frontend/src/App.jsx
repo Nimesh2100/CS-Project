@@ -49,7 +49,8 @@ function App() {
         <Route path="admin" element={<AdminDashboard />} />
         <Route path="adminteavar" element={<AdminTeaVarities />} />
         <Route path="admincrop-care" element={<AdminCropCare />} />
-        <Route path="admin-add-tea-variety" element={<AdminAddTeaVariety />} />        
+        <Route path="admin-add-tea-variety" element={<AdminAddTeaVariety />} />  
+        <Route path="/farmer-guideline" element={<FarmerGuideline />} />      
       </Route>
     </Routes>
   );

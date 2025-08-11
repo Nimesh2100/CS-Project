@@ -4,6 +4,7 @@ import back1 from "../assets/back.jpg";
 import ActivityCalander from "../assets/ActivityCalander.PNG";
 import TeaVarities from "../assets/TeaVarities.PNG";
 import CropCare from "../assets/CropCare.jpg";
+import FarmerGuideline from "../assets/FarmerGuideline.jpg";
 import "./Dashbord.css";
 
 const Dashboard = () => {
@@ -39,6 +40,17 @@ const Dashboard = () => {
       desc: "Interactive session on pest control, Sep 10.",
       link: "/cropcare", // ✅ Navigates to crop care page
     },
+
+    {
+      img: FarmerGuideline,
+      title: "Farmer Guideline",
+      desc: "Interactive session on pest control, Sep 10.",
+      link: "/FarmerGuideline", // ✅ Navigates to crop care page
+    },
+
+
+   
+
   ];
 
   return (
