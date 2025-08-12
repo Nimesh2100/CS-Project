@@ -21,8 +21,7 @@ import CropCareDetail from './pages/CropCareDetail';
 import AdminTeaVarities from "./pages/AdminTeaVarities";
 import AdminCropCare from "./pages/AdminCropCare";
 import AdminAddTeaVariety from "./pages/AdminAddTeaVariety";
-import FarmerGuide from "./pages/FarmerGuide"; // ✅ Import FarmerGuide
-import FarmerGuideline from "./pages/FarmerGuideline";
+import FarmerGuide from "./pages/FarmerGuide"; //  Import FarmerGuide
 // Import the new TeaVarH component
 import TeaVarH from "./pages/TeaVarH";
 import Live from "./pages/Live";  // import Live componen
@@ -51,7 +50,7 @@ function App() {
         <Route path="adminteavar" element={<AdminTeaVarities />} />
         <Route path="admincrop-care" element={<AdminCropCare />} />
         <Route path="admin-add-tea-variety" element={<AdminAddTeaVariety />} />  
-        <Route path="/farmer-guideline" element={<FarmerGuideline />} />      
+        <Route path="/farmer-guide" element={<FarmerGuide />} />      
       </Route>
     </Routes>
   );
