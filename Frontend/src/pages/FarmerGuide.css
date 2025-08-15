@@ -90,5 +90,5 @@
 @media (max-width: 720px) {
   .farmer-guide-page { padding-top: 90px; }
   .fg-card-image img { height: 140px; }
-  .fg-title { font-size: 28px; }
+  .fg-title { font-size:28px; }
 }

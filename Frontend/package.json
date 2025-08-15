@@ -13,6 +13,7 @@
     "@mui/icons-material": "^7.2.0",
     "@mui/material": "^7.2.0",
     "@vitejs/plugin-react": "^4.0.0",
+    "aos": "^2.3.4",
     "jspdf": "^3.0.1",
     "jspdf-autotable": "^5.0.2",
     "lucide-react": "^0.539.0",
