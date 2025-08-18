@@ -25,6 +25,8 @@ import FarmerGuide from "./pages/FarmerGuide"; //  Import FarmerGuide
 import LandPreparation from "./pages/LandPreparation";
 import TeaNursery from "./pages/TeaNursery";
 import TeaPruning from "./pages/TeaPruning";
+import TeaPlucking from "./pages/TeaPlucking.jsx";
+
 // Import the new TeaVarH component
 import TeaVarH from "./pages/TeaVarH";
 import Live from "./pages/Live";  // import Live componen
@@ -57,6 +59,7 @@ function App() {
         <Route path="/land-preparation" element={<LandPreparation />} />  
         <Route path="/tea-nursery" element={<TeaNursery />} />
         <Route path="/tea-pruning" element={<TeaPruning />} />
+        <Route path="/tea-plucking" element={<TeaPlucking />} />
 
       </Route>
     </Routes>
