@@ -29,6 +29,7 @@ import TeaPlucking from "./pages/TeaPlucking";
 
 // Import the new TeaVarH component
 import TeaVarH from "./pages/TeaVarH";
+import FarmerGuideH from "./pages/FarmerGuideH"; //  Import FarmerGuide for Home page
 import Live from "./pages/Live";  // import Live componen
 
 function App() {
@@ -54,7 +55,8 @@ function App() {
         <Route path="admin" element={<AdminDashboard />} />
         <Route path="adminteavar" element={<AdminTeaVarities />} />
         <Route path="admincrop-care" element={<AdminCropCare />} />
-        <Route path="admin-add-tea-variety" element={<AdminAddTeaVariety />} />  
+        <Route path="admin-add-tea-variety" element={<AdminAddTeaVariety />} />
+        <Route path="/farmer-guide" element={<FarmerGuideH />} />    
         <Route path="/farmer-guide" element={<FarmerGuide />} />  
         <Route path="/land-preparation" element={<LandPreparation />} />  
         <Route path="/tea-nursery" element={<TeaNursery />} />
