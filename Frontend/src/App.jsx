@@ -25,7 +25,7 @@ import FarmerGuide from "./pages/FarmerGuide"; //  Import FarmerGuide
 import LandPreparation from "./pages/LandPreparation";
 import TeaNursery from "./pages/TeaNursery";
 import TeaPruning from "./pages/TeaPruning";
-import TeaPlucking from "./pages/TeaPlucking.jsx";
+import TeaPlucking from "./pages/TeaPlucking";
 
 // Import the new TeaVarH component
 import TeaVarH from "./pages/TeaVarH";
