@@ -44,8 +44,8 @@ const Dashboard = () => {
     {
       img: FarmerGuideline,
       title: "Farmer Guideline",
-      desc: "Interactive session on pest control, Sep 10.",
-      link: "/FarmerGuideline", // ✅ Navigates to crop care page
+      desc: "Step-by-step farming practices and techniques.",
+      link: "/farmer-guide", // ✅ Navigates to farmer guideline page
     },
 
 
